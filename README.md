@@ -69,21 +69,24 @@ Through this project, I gained practical experience in data cleaning, data trans
 
 **8. Dashboard Screenshots**
 
-**Executive Dashboard**
 
-![Executive Dashboard](Executive Dashboard.PNG)
+### 1. Executive Dashboard
 
-**Sales & Product Analysis**
+![Executive Dashboard](Executive%20Dashboard.PNG)
 
-"Sales & Product Analysis" (Sales%20%26%20Product%20Analysis%20Dashboard.PNG)
+### 2. Sales & Product Analysis
 
-**Customer & Regional Analysis**
+![Sales & Product Analysis](Sales%20%26%20Product%20Analysis%20Dashboard.PNG)
 
-"Customer & Regional Analysis" (Customer%20%26%20Regional%20Analysis.PNG)
+### 3. Customer & Regional Analysis
 
-**Orders & Returns Analysis**
+![Customer & Regional Analysis](Customer%20%26%20Regional%20Analysis.PNG)
 
-"Orders & Returns Analysis" (Orders%20%26%20Return%20Analysis.PNG)
+### 4. Orders & Returns Analysis
+
+![Orders & Returns Analysis](Orders%20%26%20Return%20Analysis.PNG)
+
+
 
 **9. Conclusion**
 
