@@ -76,7 +76,7 @@ Through this project, I gained practical experience in data cleaning, data trans
 
 ### 2. Sales & Product Analysis
 
-![Sales & Product Analysis](Sales%20%26%20Product%20Analysis%20Dashboard.PNG)
+![Sales & Product Analysis](Sales-Product-Analysis.png)
 
 ### 3. Customer & Regional Analysis
 
