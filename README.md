@@ -71,7 +71,7 @@ Through this project, I gained practical experience in data cleaning, data trans
 
 **Executive Dashboard**
 
-![Executive Dashboard] (Executive Dashboard.png)
+![Executive Dashboard](Executive Dashboard.PNG)
 
 **Sales & Product Analysis**
 
