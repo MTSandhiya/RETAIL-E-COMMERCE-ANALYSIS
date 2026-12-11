@@ -71,7 +71,7 @@ Through this project, I gained practical experience in data cleaning, data trans
 
 **Executive Dashboard**
 
-"Executive Dashboard" ("C:\Users\user\OneDrive\Pictures\Screenshots\Executive Dashboard.PNG")
+"Executive Dashboard" (Executive Dashboard.png)
 
 **Sales & Product Analysis**
 
